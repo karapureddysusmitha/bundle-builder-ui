@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Bundle Builder</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>Build Your Perfect Bundle</h1>
+            <p>Select 3 or more products to unlock 30% off your entire bundle!</p>
+        </header>
+
+        <main class="bundle-builder">
+            <!-- Product Grid -->
+            <section class="product-grid">
+                <div class="product-card" data-product-id="1">
+                    <img src="assets/1.jpg" alt="Product 1" class="product-image" />
+                    <div class="product-info">
+                        <h3 class="product-title">Premium Coffee Beans</h3>
+                        <p class="product-price">$24.99</p>
+                        <button class="add-to-bundle-btn" data-product-id="1">
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="2">
+                    <img src="assets/2.jpg" alt="Product 2" class="product-image" />
+                    <div class="product-info">
+                        <h3 class="product-title">Artisan Tea Set</h3>
+                        <p class="product-price">$19.99</p>
+                        <button class="add-to-bundle-btn" data-product-id="2">
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="3">
+                    <img src="assets/3.jpg" alt="Product 3" class="product-image" />
+                    <div class="product-info">
+                        <h3 class="product-title">Stainless Steel Mug</h3>
+                        <p class="product-price">$15.99</p>
+                        <button class="add-to-bundle-btn" data-product-id="3">
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="4">
+                    <img src="assets/4.jpg" alt="Product 4" class="product-image" />
+                    <div class="product-info">
+                        <h3 class="product-title">French Press</h3>
+                        <p class="product-price">$34.99</p>
+                        <button class="add-to-bundle-btn" data-product-id="4">
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="5">
+                    <img src="assets/5.jpg" alt="Product 5" class="product-image" />
+                    <div class="product-info">
+                        <h3 class="product-title">Coffee Grinder</h3>
+                        <p class="product-price">$29.99</p>
+                        <button class="add-to-bundle-btn" data-product-id="5">
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+
+                <div class="product-card" data-product-id="6">
+                    <img src="assets/6.jpg" alt="Product 6" class="product-image" />
+                    <div class="product-info">
+                        <h3 class="product-title">Tea Infuser</h3>
+                        <p class="product-price">$12.99</p>
+                        <button class="add-to-bundle-btn" data-product-id="6">
+                            <span class="btn-text">Add to Bundle</span>
+                            <span class="btn-icon">+</span>
+                        </button>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Bundle Sidebar -->
+            <aside class="bundle-sidebar">
+                <div class="sidebar-header">
+                    <h2>Your Bundle</h2>
+                    <div class="progress-container">
+                        <div class="progress-bar">
+                            <div class="progress-fill" id="progress-fill"></div>
+                        </div>
+                        <span class="progress-text" id="progress-text">0/3 items</span>
+                    </div>
+                </div>
+
+                <div class="selected-items" id="selected-items">
+                    <p class="empty-state">Add products to build your bundle</p>
+                </div>
+
+                <div class="bundle-summary">
+                    <div class="discount-info">
+                        <span class="discount-label">Bundle Discount:</span>
+                        <span class="discount-value" id="discount-value">0%</span>
+                    </div>
+                    <div class="subtotal">
+                        <span class="subtotal-label">Subtotal:</span>
+                        <span class="subtotal-value" id="subtotal-value">$0.00</span>
+                    </div>
+                    <button class="cta-button" id="cta-button" disabled>
+                        Add Bundle to Cart
+                    </button>
+                </div>
+            </aside>
+        </main>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
